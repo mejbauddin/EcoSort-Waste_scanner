@@ -10,5 +10,5 @@ The file is unchanged. Only the name changed (model.onnx -> iany-waste-v1.onnx).
 Class order: can, glass, organic, other, paper, plastic_bottle, plastic_other.
 
 The model was trained by that team, not by us. Our work is the photo
-preparation, the API, the database, the review rule, the evaluation and the
+preparation, the API, the review rule, the evaluation and the
 web page. Keep this file when you copy the project.
