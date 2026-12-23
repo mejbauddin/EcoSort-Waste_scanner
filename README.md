@@ -10,7 +10,7 @@ A final project for *Professional Training 2* (PT2), built by a group of four: f
 ![ONNX](https://img.shields.io/badge/ONNX%20Runtime-1.23-005CED?logo=onnx&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)
 
-![The Scan page](docs/screenshot.png)
+![The Scan page](screenshot.png)
 
 ---
 
