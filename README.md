@@ -7,7 +7,7 @@ the right material, and that answer is stored next to the model's guess. The
 Stats page counts both, so we can say how often the model was right.
 
 This is our final project for Professional Training 2. Four people: frontend,
-backend, machine learning, Docker.
+backend, machine learning, Docker..
 
 ![The scan page](screenshot.png)
 
